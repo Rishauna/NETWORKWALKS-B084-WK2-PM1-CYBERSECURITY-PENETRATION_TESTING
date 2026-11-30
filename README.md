@@ -68,18 +68,16 @@ The findings demonstrate that sensitive information can be exposed when web dire
 document protection mechanisms, and database backups are not adequately secured. 
 The most significant concerns identified during the exercise were: 
 
-```text
-[01] PUBLIC DIRECTORY INDEXING
-     Public directory indexing exposing application resources.
+[01] PUBLIC DIRECTORY INDEXING  Public directory indexing exposing application resources.
 
-[02] DOCUMENT PASSWORD PROTECTION
-     Successful recovery of passwords protecting the three PDF documents.
+[02] DOCUMENT PASSWORD PROTECTION Successful recovery of passwords protecting the three PDF documents.
 
-[03] DATABASE BACKUP EXPOSURE
-     Sensitive employee and shareholder information contained in the SQL backup.
+[03] DATABASE BACKUP EXPOSURE Sensitive employee and shareholder information contained in the SQL backup.
 
-[04] TECHNOLOGY INFORMATION DISCLOSURE
-     Disclosure of server and application technology information.
+[04] TECHNOLOGY INFORMATION DISCLOSURE Disclosure of server and application technology information.
 
-[05] DNS & EMAIL SECURITY
-     DNS and email security configuration weaknesses requiring improvement.
+[05] DNS & EMAIL SECURITY DNS and email security configuration weaknesses requiring improvement.
+
+The organization should prioritize protecting sensitive files, restricting access to confidential 
+information, and strengthening its web application and backup security controls. 
+
