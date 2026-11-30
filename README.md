@@ -1116,7 +1116,8 @@ Rishauna Gunning
 
 Cybersecurity Trainee B084
 <div align="center">
-
+https://lnkd.in/p/ejUdcSBW
+  
 **END OF ASSESSMENT REPORT**
 
 `NETWORKWALKS // CYBERSECURITY TRAINING`
