@@ -116,3 +116,26 @@ PRIMARY TARGET
 [08] Security risk evaluation.
 [09] Remediation recommendations.
 ```
+ <h3> 2.2 Tools Used   </h3>
+
+ 
+The following tools were used throughout the assessment.
+
+| TOOL | PURPOSE |
+|:---|:---|
+| **Kali Linux** | Primary penetration testing environment |
+| **TheHarvester** | Domain and hostname reconnaissance |
+| **WHOIS** | Domain registration investigation |
+| **DNS utilities** | DNS record investigation |
+| **Nmap** | Network and service reconnaissance |
+| **Zenmap** | Graphical network scanning |
+| **WhatWeb** | Website technology identification |
+| **WAFW00F** | Web application firewall identification |
+| **cURL** | HTTP requests and response analysis |
+| **Web browser** | Manual inspection of website resources |
+| **PDF analysis tools** | PDF metadata and password investigation |
+| **John the Ripper** | Password recovery investigation |
+| **MariaDB** | SQL database import and examination |
+| **Nano** | SQL backup modification |
+| **SHA-256** | Evidence integrity verification |
+| **Linux terminal** | Command execution and evidence collection |
