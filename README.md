@@ -16,32 +16,29 @@
     as part of the NetworkWalks cybersecurity training program. The objective was to
     evaluate the security of the hospital's web application and investigate potential
     exposure of confidential information across three assessment milestones. 
+    
    <strong>M1 – Initial Access:</strong> The assessment involved investigating the
     target website and retrieving three confidential patient PDF laboratory reports.
     Reconnaissance identified the target domain, web technologies, and publicly
     accessible resources. An accessible <code>/patient/</code> directory listing
     exposed application-related files and directories. Three PDF documents were
     successfully retrieved.
- 
-
-  <p><strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
+    
+   <strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
     examined to investigate their password protection. Password recovery or
-    identification was completed, allowing the documents to be opened.</p>
-  <p>
-    <strong>M3 – Attack (Cracking):</strong> The SQL backup file
+    identification was completed, allowing the documents to be opened.
+    
+  <strong>M3 – Attack (Cracking):</strong> The SQL backup file
     <code>mediroza_db_backup_2019.sql</code> was investigated using MariaDB to
     retrieve the required employee salary and shareholder information. An initial
     database selection error was resolved by modifying the SQL file to create and
     select the local <code>mediroza_lab</code> database. The backup was successfully
     imported, allowing its tables and contents to be examined and the requested
-    information to be identified.
-  </p>
-  <p>The assessment used Kali Linux and various reconnaissance, web application,
+    information to be identified.The assessment used Kali Linux and various reconnaissance, web application,
     document analysis, password recovery, and database investigation tools.
-  </p>
-  <p>
     The assessment identified security concerns involving directory exposure,
     document password protection, and the handling of sensitive database information.
+    
   </p>
 
 </div>
