@@ -12,15 +12,12 @@
 
   <h2>EXECUTIVE SUMMARY</h2>
 
- 
-    The penetration testing assessment was conducted against Mediroza General Hospital
+  <p>The penetration testing assessment was conducted against Mediroza General Hospital
     as part of the NetworkWalks cybersecurity training program. The objective was to
     evaluate the security of the hospital's web application and investigate potential
-    exposure of confidential information across three assessment milestones.
-
-
-  <p>
-    <strong>M1 – Initial Access:</strong> The assessment involved investigating the
+    exposure of confidential information across three assessment milestones. </p>
+    
+  <p> <strong>M1 – Initial Access:</strong> The assessment involved investigating the
     target website and retrieving three confidential patient PDF laboratory reports.
     Reconnaissance identified the target domain, web technologies, and publicly
     accessible resources. An accessible <code>/patient/</code> directory listing
@@ -28,11 +25,9 @@
     successfully retrieved.
   </p>
 
-  <p>
-    <strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
+  <p><strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
     examined to investigate their password protection. Password recovery or
-    identification was completed, allowing the documents to be opened.
-  </p>
+    identification was completed, allowing the documents to be opened.</p>
 
   <p>
     <strong>M3 – Attack (Cracking):</strong> The SQL backup file
@@ -43,7 +38,6 @@
     imported, allowing its tables and contents to be examined and the requested
     information to be identified.
   </p>
-
   <p>
     The assessment used Kali Linux and various reconnaissance, web application,
     document analysis, password recovery, and database investigation tools.
