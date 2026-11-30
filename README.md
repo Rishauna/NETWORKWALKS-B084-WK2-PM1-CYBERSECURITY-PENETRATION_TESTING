@@ -81,3 +81,38 @@ The most significant concerns identified during the exercise were:
 The organization should prioritize protecting sensitive files, restricting access to confidential 
 information, and strengthening its web application and backup security controls. 
 
+ <h2>SCOPE AND METHODOLOGY</h2>
+ <h3> 1.3 2.1 Assessment Scope  </h3>
+
+
+
+## 04 // ASSESSMENT SCOPE
+
+The assessment focused on the Mediroza General Hospital web application and the supporting 
+files provided or obtained during the authorized NetworkWalks exercise.
+
+### TARGET INFORMATION
+
+```text
+PRIMARY TARGET
+│
+├── Domain: medirozahospital.com
+├── Website: https://medirozahospital.com
+├── Application area: Patient-related web resources.
+├── Documents: Three PDF laboratory reports.
+└── Database file: mediroza_db_backup_2019.sql
+```
+
+### ASSESSMENT COVERAGE
+
+```text
+[01] Domain and infrastructure reconnaissance.
+[02] Web application investigation.
+[03] Identification of publicly accessible resources.
+[04] Retrieval of three PDF laboratory reports.
+[05] PDF password security assessment.
+[06] SQL database backup investigation.
+[07] Employee salary and shareholder information identification.
+[08] Security risk evaluation.
+[09] Remediation recommendations.
+```
