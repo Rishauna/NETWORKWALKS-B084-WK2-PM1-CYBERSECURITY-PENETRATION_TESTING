@@ -46,9 +46,17 @@
 
 <div class="1.2-Key-Results ">
 
-  <h2>1.2 Key Results </h2>
+  <h3>1.2 Key Results </h3>
 
+## 02 // MILESTONE COMPLETION STATUS
+<p>| MILESTONE | OBJECTIVE | RESULT |
+|:---|:---|:---|
+| **M1 – Initial Access** | Retrieve three PDF reports | Successfully completed |
+| **M2 – Data Extraction** | Recover passwords for three PDFs | Successfully completed |
+| **M3 – Attack (Cracking)** | Identify employee salaries and shareholder details | Successfully completed |
+| **M4 – Reporting** | Document findings and remediation | Report prepared |</p>
 
-  </p>
+### 1.3 Overall Security Assessment
+ 
 
 </div>
