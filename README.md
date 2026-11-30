@@ -139,3 +139,200 @@ The following tools were used throughout the assessment.
 | **Nano** | SQL backup modification |
 | **SHA-256** | Evidence integrity verification |
 | **Linux terminal** | Command execution and evidence collection |
+
+
+## 2.3 METHODOLOGY
+
+The assessment followed the three milestones established by the NetworkWalks project.
+
+### `[ M1 ]` — INITIAL ACCESS
+
+Reconnaissance and web application investigation were performed to identify accessible 
+resources and retrieve the three required PDF documents.
+
+### `[ M2 ]` — DATA EXTRACTION
+
+The three retrieved PDF documents were examined to assess their password protection. 
+Password recovery or identification was performed, and the contents were accessed for the 
+exercise.
+
+### `[ M3 ]` — ATTACK (CRACKING)
+
+The supplied SQL database backup was investigated using MariaDB. The database was 
+imported into a local environment, and the tables were examined to identify the required 
+employee salary and shareholder information.
+
+### `[ M4 ]` — REPORTING
+
+Evidence was reviewed, security implications were evaluated, and recommendations were 
+developed for each identified weakness.
+
+# M1 – INITIAL ACCESS
+
+## 3.1 OBJECTIVE
+
+The objective of M1 was to attack the website and retrieve three confidential patient PDF 
+laboratory reports.
+
+The assessment began with reconnaissance to identify the target's publicly available 
+information, technologies, and application resources.
+
+---
+
+## 3.2 RECONNAISSANCE
+
+### `[01]` WHOIS INVESTIGATION
+
+WHOIS was used to collect domain registration information.
+
+The investigation identified:
+
+- Domain registrar: Namecheap.
+- Registration and update information.
+- Nameserver information.
+- DNSSEC status.
+
+The collected WHOIS information provided an initial understanding of the target domain's 
+registration and DNS configuration.
+
+### `[02]` DNS INVESTIGATION
+
+DNS records were examined to identify the target's infrastructure.
+
+The investigation identified the following IPv4 address:
+
+```text
+199.188.201.16
+```
+
+The domain's DNS configuration was also reviewed, including its email authentication records.
+
+### `[03]` THEHARVESTER
+
+TheHarvester was used to collect publicly available domain-related information.
+
+The investigation identified hostnames associated with the target, including:
+
+```text
+ftp
+heartpatient
+mail
+```
+
+These results provided additional information about the target's publicly identifiable 
+infrastructure.
+
+### `[04]` WEBSITE TECHNOLOGY IDENTIFICATION
+
+WhatWeb and WAFW00F were used to investigate the website's technology and security 
+configuration.
+
+The assessment identified:
+
+- LiteSpeed web server.
+- PHP 8.2.36.
+- Mediroza CMS 1.4.2.
+- LiteSpeed-related web application firewall information.
+
+### `[05]` NETWORK AND SERVICE RECONNAISSANCE
+
+Nmap and Zenmap were used to investigate network services associated with the target.
+
+The collected results included information identifying HAProxy 2.x on the HTTPS service.
+
+## 3.3 WEB APPLICATION INVESTIGATION
+
+cURL and a web browser were used to examine the target website and its publicly accessible 
+resources.
+
+The investigation included:
+
+- HTTP response inspection.
+- Website metadata collection.
+- Patient login interface inspection.
+- Staff login interface inspection.
+- Application directory investigation.
+- Access-control observations.
+
+The `/patient/` directory was discovered to be accessible without authentication.
+
+The web server displayed a directory listing containing application-related resources.
+
+The listing included:
+
+```text
+/patient/
+│
+├── reports/
+├── download.php
+├── error_log
+├── login.php
+├── logout.php
+└── portal.php
+```
+
+This revealed information about the internal structure of the patient application.
+
+The `robots.txt` file was also examined and contained the following entries:
+
+```text
+User-agent: *
+Disallow: /patient/
+Disallow: /staff/
+Disallow: /old/
+
+Sitemap: https://medirozahospital.com/sitemap.xml
+```
+
+These entries provided additional information about application paths.
+
+The `robots.txt` file does not enforce access restrictions; it only provides instructions to compliant web crawlers.
+
+---
+
+## 3.4 RETRIEVAL OF PDF LABORATORY REPORTS
+
+Following the website investigation, three PDF laboratory reports required for the M1 exercise were successfully retrieved.
+
+The documents were retained for the subsequent M2 password security investigation.
+
+The retrieved documents were:
+
+```text
+[01] patient_report_1.pdf
+[02] patient_report_2.pdf
+[03] patient_report_3.pdf
+```
+
+The documents were subsequently examined to determine their password protection and whether their contents could be accessed.
+
+---
+
+## 3.5 M1 RESULTS
+
+M1 was successfully completed.
+
+The assessment identified publicly accessible application resources and successfully retrieved all three required PDF documents.
+
+### SECURITY SIGNIFICANCE
+
+The exposure of application directories and the retrieval of confidential documents demonstrate the importance of restricting access to sensitive resources and ensuring that document storage locations are properly secured.
+
+---
+
+## 3.6 M1 EVIDENCE
+
+| EVIDENCE ID | DESCRIPTION |
+|:---|:---|
+| `M1-E01` | WHOIS domain information |
+| `M1-E02` | DNS records |
+| `M1-E03` | TheHarvester results |
+| `M1-E04` | WAFW00F results |
+| `M1-E05` | Nmap / Zenmap results |
+| `M1-E06` | HTTP response investigation |
+| `M1-E07` | Website metadata |
+| `M1-E08` | robots.txt contents |
+| `M1-E09` | Public patient directory listing |
+| `M1-E10` | Retrieved PDF report 1 |
+| `M1-E11` | Retrieved PDF report 2 |
+| `M1-E12` | Retrieved PDF report 3 |
