@@ -1110,6 +1110,11 @@ The report should demonstrate successful completion of the assessment without un
 
 ---
 
+## 🖋️ ****Author****
+
+Rishauna Gunning     
+
+Cybersecurity Trainee B084
 <div align="center">
 
 **END OF ASSESSMENT REPORT**
