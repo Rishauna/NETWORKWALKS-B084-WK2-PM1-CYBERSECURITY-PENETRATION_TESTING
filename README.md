@@ -12,12 +12,12 @@
 
   <h2>EXECUTIVE SUMMARY</h2>
 
-  <p>
+ 
     The penetration testing assessment was conducted against Mediroza General Hospital
     as part of the NetworkWalks cybersecurity training program. The objective was to
     evaluate the security of the hospital's web application and investigate potential
     exposure of confidential information across three assessment milestones.
-  </p>
+
 
   <p>
     <strong>M1 – Initial Access:</strong> The assessment involved investigating the
