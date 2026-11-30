@@ -8,36 +8,50 @@
 
 [Executive Summary] · [Scope and Methodology] · [M1 – Initial Access] · [M2 – Data Extraction]· [M3 – Attack (Cracking)] · [Findings and Proof of Exploitation] · [Risk Rating ] · [Recommendations and Remediation]· [Assessment Limitations] · [Conclusion] · [Evidence and Appendices]
 
+<div class="executive-summary">
+
+  <h2>EXECUTIVE SUMMARY</h2>
+
+  <p>
+    The penetration testing assessment was conducted against Mediroza General Hospital
+    as part of the NetworkWalks cybersecurity training program. The objective was to
+    evaluate the security of the hospital's web application and investigate potential
+    exposure of confidential information across three assessment milestones.
+  </p>
+
+  <p>
+    <strong>M1 – Initial Access:</strong> The assessment involved investigating the
+    target website and retrieving three confidential patient PDF laboratory reports.
+    Reconnaissance identified the target domain, web technologies, and publicly
+    accessible resources. An accessible <code>/patient/</code> directory listing
+    exposed application-related files and directories. Three PDF documents were
+    successfully retrieved.
+  </p>
+
+  <p>
+    <strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
+    examined to investigate their password protection. Password recovery or
+    identification was completed, allowing the documents to be opened.
+  </p>
+
+  <p>
+    <strong>M3 – Attack (Cracking):</strong> The SQL backup file
+    <code>mediroza_db_backup_2019.sql</code> was investigated using MariaDB to
+    retrieve the required employee salary and shareholder information. An initial
+    database selection error was resolved by modifying the SQL file to create and
+    select the local <code>mediroza_lab</code> database. The backup was successfully
+    imported, allowing its tables and contents to be examined and the requested
+    information to be identified.
+  </p>
+
+  <p>
+    The assessment used Kali Linux and various reconnaissance, web application,
+    document analysis, password recovery, and database investigation tools.
+  </p>
+
+  <p>
+    The assessment identified security concerns involving directory exposure,
+    document password protection, and the handling of sensitive database information.
+  </p>
+
 </div>
-<h2 align="center">EXECUTIVE SUMMARY</h2>
-
-### 1.1 Engagement Overview
-
-
-This penetration testing assessment was conducted against Mediroza General Hospital as part 
-of the NetworkWalks cybersecurity training programme. 
-The primary objective was to evaluate the security of the hospital's web application and 
-investigate potential exposure of confidential information through three practical assessment 
-milestones. 
-The engagement consisted of three main activities: 
-● M1 – Initial Access: Investigate the target website and retrieve three confidential patient 
-PDF laboratory reports. 
-● M2 – Data Extraction: Investigate and recover the password protection on all three 
-retrieved PDF documents. 
-● M3 – Attack (Cracking): Investigate the hospital's SQL database backup and retrieve 
-the required employee salary and shareholder information. 
-The assessment was conducted using Kali Linux and several reconnaissance, web application, 
-document analysis, password recovery, and database investigation tools. 
-During M1, reconnaissance activities identified information about the target domain, web 
-technologies, and publicly accessible application resources. An accessible /patient/ 
-directory listing was identified, exposing several application-related files and directories. The 
-three PDF reports required for the exercise were successfully retrieved. 
-During M2, all three PDF documents were investigated. Password recovery or identification was 
-successfully completed, and the documents were opened for examination. 
-During M3, a database backup named mediroza_db_backup_2019.sql was investigated 
-using MariaDB. The SQL file initially encountered a database selection error. This was resolved 
-by modifying the SQL file to create and select a local database named mediroza_lab. The 
-backup was successfully imported, and the database tables and their contents were displayed. 
-The required employee salary and shareholder information was successfully identified. 
-The assessment demonstrated weaknesses involving directory exposure, document password 
-protection, and the handling of sensitive database information.
