@@ -10,7 +10,8 @@
 
 <div class="executive-summary">
 
-  <h2>1.1 Engagement Overview </h2>
+  <h2>EXECUTIVE SUMMARY</h2>
+  <h3>1.1 Engagement Overview</h3>
 
   <p>The penetration testing assessment was conducted against Mediroza General Hospital
     as part of the NetworkWalks cybersecurity training program. The objective was to
