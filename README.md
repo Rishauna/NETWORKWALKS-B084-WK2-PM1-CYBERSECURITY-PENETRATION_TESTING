@@ -2,12 +2,10 @@
 
 <div align="center">
 
-# MEDIROZA / SECURITY LAB
+# Rishauna Gunnning / PENETRATION TESTING
 
-`CASE-04` &nbsp;·&nbsp; `ASSESSMENT` &nbsp;·&nbsp; `2026`
+`Week 4` &nbsp;·&nbsp; `PENETRATION TESTING` &nbsp;·&nbsp; `2026`
 
-**Technical investigation & security documentation**
-
-[ OVERVIEW ] · [ METHODOLOGY ] · [ FINDINGS ] · [ REPORT ]
+[Executive Summary] · [Scope and Methodology] · [M1 – Initial Access] · [M2 – Data Extraction]· [M3 – Attack (Cracking)] · [Findings and Proof of Exploitation] · [Risk Rating ] · [Recommendations and Remediation]· [Assessment Limitations] · [Conclusion] · [Evidence and Appendices]
 
 </div>
