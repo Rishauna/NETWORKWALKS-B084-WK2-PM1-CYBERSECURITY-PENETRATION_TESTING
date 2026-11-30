@@ -549,7 +549,7 @@ The following improvements are recommended:
 | `M2-E20` | SHA-256 evidence verification |
 
 ---
-
+[📦 Download Assessment Evidence (ZIP)](./M2.tar)
 ### CONFIDENTIALITY NOTICE
 
 Patient names, identification numbers, dates of birth, laboratory results, and other personal medical information have been excluded from this report. Screenshots submitted as evidence should be redacted to protect patient confidentiality.
@@ -727,7 +727,7 @@ The following improvements are recommended:
 | `M3-E10` | Successful display of table contents |
 | `M3-E11` | Redacted evidence of employee and shareholder information |
 
-
+[📦 Download Assessment Evidence (ZIP)](./M3.tar)
 # 6. FINDINGS AND PROOF OF EXPLOITATION
 
 This section consolidates the security findings identified across all three milestones.
