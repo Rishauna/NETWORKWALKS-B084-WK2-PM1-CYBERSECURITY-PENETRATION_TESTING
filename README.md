@@ -24,7 +24,7 @@
     exposed application-related files and directories. Three PDF documents were
     successfully retrieved.
     
-   <strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
+  <strong>M2 – Data Extraction:</strong> The three retrieved PDF documents were
     examined to investigate their password protection. Password recovery or
     identification was completed, allowing the documents to be opened.
     
