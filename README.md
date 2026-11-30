@@ -48,7 +48,7 @@
 
   <h3>1.2 Key Results </h3>
 
-MILESTONE COMPLETION STATUS
+
 | MILESTONE | OBJECTIVE | RESULT |
 |:---|:---|:---|
 | **M1 – Initial Access** | Retrieve three PDF reports | Successfully completed |
@@ -56,7 +56,30 @@ MILESTONE COMPLETION STATUS
 | **M3 – Attack (Cracking)** | Identify employee salaries and shareholder details | Successfully completed |
 | **M4 – Reporting** | Document findings and remediation | Report prepared |
 
-### 1.3 Overall Security Assessment
+ 
  
 
 </div>
+
+
+ <h3>1.3 Overall Security Assessment  </h3>
+
+The findings demonstrate that sensitive information can be exposed when web directories, 
+document protection mechanisms, and database backups are not adequately secured. 
+The most significant concerns identified during the exercise were: 
+
+```text
+[01] PUBLIC DIRECTORY INDEXING
+     Public directory indexing exposing application resources.
+
+[02] DOCUMENT PASSWORD PROTECTION
+     Successful recovery of passwords protecting the three PDF documents.
+
+[03] DATABASE BACKUP EXPOSURE
+     Sensitive employee and shareholder information contained in the SQL backup.
+
+[04] TECHNOLOGY INFORMATION DISCLOSURE
+     Disclosure of server and application technology information.
+
+[05] DNS & EMAIL SECURITY
+     DNS and email security configuration weaknesses requiring improvement.
